@@ -1,0 +1,5 @@
+{
+  "name": "vardhjain-mods",
+  "owner": { "name": "vardhjain" },
+  "plugins": [{ "name": "prompt-master", "source": "./" }]
+}
